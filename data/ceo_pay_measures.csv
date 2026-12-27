@@ -1,0 +1,198 @@
+ticker,sector,selected_measure,measure_bucket,listed_buckets,filing,filed
+AMZN,Consumer Discretionary,,Not disclosed,,0001104659-26-041026,2026-04-09
+WMT,Consumer Staples,Net sales,Revenue / sales,Profit / income; Return on capital; Revenue / sales,0001193125-26-173673,2026-04-23
+UNH,Health Care,Adjusted EPS,EPS,Cash flow; EPS; Other; Profit / income; Return on capital; Revenue / sales,0001104659-26-046125,2026-04-21
+AAPL,Information Technology,Net Sales,Revenue / sales,Profit / income; Revenue / sales; TSR / stock price,0001308179-26-000008,2026-01-08
+MCK,Health Care,Adjusted EPS,EPS,Cash flow; EPS; Profit / income; Return on capital,0000927653-26-000169,2026-06-12
+GOOGL,Communication Services,1-Year TSR Relative to S&P 100,TSR / stock price,TSR / stock price,0001308179-26-000342,2026-04-24
+CVS,Health Care,Adjusted Earnings Per Share,EPS,EPS; Profit / income; TSR / stock price,0001308179-26-000201,2026-04-03
+XOM,Energy,CFOAS,Cash flow,Cash flow; Other; Profit / income; Return on capital; TSR / stock price,0001193125-26-147614,2026-04-08
+COR,Health Care,Adjusted EPS,EPS,Cash flow; EPS; Profit / income; Return on capital,0001628280-26-003061,2026-01-22
+MSFT,Information Technology,Microsoft Incentive Plan Revenue,Revenue / sales,Profit / income; Revenue / sales; TSR / stock price,0001193125-26-427849,2026-10-21
+COST,Consumer Staples,Net Sales Adjusted for Changes in Foreign Currencies,Revenue / sales,Profit / income; Revenue / sales,0000909832-25-000159,2025-12-04
+CI,Health Care,"adjusted income from operations, per share",EPS,EPS; Other; Profit / income; Revenue / sales; TSR / stock price,0001739940-26-000023,2026-03-13
+CAH,Health Care,non-GAAP diluted EPS,EPS,Cash flow; EPS; Other; Profit / income,0001308179-26-000402,2026-09-21
+NVDA,Information Technology,Non-GAAP Operating Income,Profit / income,Profit / income; Revenue / sales; TSR / stock price,0001045810-26-000036,2026-05-12
+META,Communication Services,Revenue,Revenue / sales,Revenue / sales,0001628280-26-025532,2026-04-16
+ELV,Health Care,Adjusted Shareholders' Net Income,Profit / income,EPS; Profit / income; Revenue / sales,0001156039-26-000031,2026-03-27
+CNC,Health Care,Adjusted Diluted EPS,EPS,EPS; Profit / income; Revenue / sales; TSR / stock price,0001071739-26-000077,2026-03-26
+CVX,Energy,ROCE,Return on capital,Cash flow; Profit / income; Return on capital,0001193125-26-145617,2026-04-07
+F,Consumer Discretionary,Company Adjusted EBIT Margin,Profit / income,Cash flow; Other; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001552781-26-000164,2026-03-27
+GM,Consumer Discretionary,EBIT-adjusted,Profit / income,Profit / income; TSR / stock price,0001467858-26-000022,2026-04-20
+HD,Consumer Discretionary,Operating Profit,Profit / income,,0000354950-26-000090,2026-04-07
+KR,Consumer Staples,Adjusted FIFO Operating Profit,Profit / income,EPS; Profit / income; Revenue / sales,0001104659-26-060250,2026-05-13
+VZ,Communication Services,Adjusted EPS,EPS,Cash flow; EPS; Profit / income; Revenue / sales; TSR / stock price,0001308179-26-000210,2026-04-06
+MPC,Energy,MPC Relative TSR Performance Percentile,TSR / stock price,Cash flow; Profit / income; TSR / stock price,0001510295-26-000023,2026-03-16
+PSX,Energy,Adjusted PSP ROCE,Return on capital,Other; Profit / income; Return on capital; TSR / stock price,0001534701-26-000010,2026-04-02
+HUM,Health Care,Adjusted EPS,EPS,Profit / income; TSR / stock price,0001104659-26-024393,2026-03-06
+T,Communication Services,Standalone AT&T Adjusted Operating Income,Profit / income,Cash flow; EPS; Profit / income; Return on capital; TSR / stock price,0001193125-26-119888,2026-03-23
+CMCSA,Communication Services,Adjusted EBITDA,Profit / income,Cash flow; EPS; Profit / income; Return on capital; Revenue / sales,0001193125-26-177138,2026-04-24
+VLO,Energy,adjusted EPS,EPS,EPS; TSR / stock price,0001628280-26-019806,2026-03-19
+DELL,Information Technology,non-GAAP operating income,Profit / income,Profit / income; Revenue / sales; TSR / stock price,0001193125-26-226734,2026-05-15
+TGT,Consumer Staples,Net Sales,Revenue / sales,EPS; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001628280-26-027508,2026-04-27
+TSLA,Consumer Discretionary,revenue,Revenue / sales,Other; Profit / income; Revenue / sales,0001104659-26-116700,2026-10-19
+FDX,Industrials,adjusted consolidated operating income,Profit / income,EPS; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001104659-26-097836,2026-08-17
+DIS,Communication Services,Adjusted Total Segment Operating Income,Profit / income,Cash flow; EPS; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001744489-26-000013,2026-01-22
+JNJ,Health Care,Annual relative total shareholder return,TSR / stock price,Cash flow; EPS; Other; Revenue / sales; TSR / stock price,0000200406-26-000063,2026-03-11
+PEP,Consumer Staples,Core Constant Currency EPS Change,EPS,Cash flow; EPS; Other; Profit / income; Revenue / sales; TSR / stock price,0001308179-26-000169,2026-03-27
+BA,Industrials,Free cash flow,Cash flow,Cash flow; EPS; Other; Revenue / sales,0001193125-26-096787,2026-03-06
+UPS,Industrials,Adjusted Operating Profit,Profit / income,Cash flow; EPS; Profit / income; Return on capital; Revenue / sales,0001628280-26-019856,2026-03-19
+RTX,Industrials,Adjusted EPS,EPS,Cash flow; EPS; Profit / income; Return on capital; TSR / stock price,0001308179-26-000036,2026-03-09
+TMUS,Communication Services,Adjusted Free Cash Flow,Cash flow,Cash flow; Profit / income; Revenue / sales,0001193125-26-181884,2026-04-27
+LOW,Consumer Discretionary,Operating income,Profit / income,Other; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0000060667-26-000056,2026-04-16
+SYY,Consumer Staples,Operating Income,Profit / income,EPS; Other; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0000096021-26-000037,2026-10-01
+PG,Consumer Staples,Organic Sales Growth,Revenue / sales,Cash flow; EPS; Profit / income; Revenue / sales; TSR / stock price,0001193125-26-372211,2026-08-28
+ADM,Consumer Staples,Adjusted ROIC,Return on capital,EPS; Profit / income; Return on capital,0001193125-26-126218,2026-03-26
+HCA,Health Care,Adjusted EBITDA,Profit / income,EPS; Other; Profit / income,0001193125-26-106142,2026-03-13
+LMT,Industrials,Free Cash Flow,Cash flow,Cash flow; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0000936468-26-000004,2026-03-26
+BG,Consumer Staples,Adjusted Earnings Per Share,EPS,EPS; Other; TSR / stock price,0001628280-26-024588,2026-04-10
+ACN,Information Technology,Operating income,Profit / income,EPS; Profit / income; TSR / stock price,0001308179-25-000651,2025-12-12
+CAT,Industrials,Return on Equity,Return on capital,EPS; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001308179-26-000358,2026-04-30
+IBM,Information Technology,Revenue,Revenue / sales,Cash flow; EPS; Revenue / sales,0000051143-26-000025,2026-03-10
+ORCL,Information Technology,Non-GAAPOperatingIncomeGrowth,Profit / income,Profit / income; Revenue / sales,0001193125-26-402816,2026-09-25
+LLY,Health Care,adjusted non-GAAP EPS,EPS,EPS; Revenue / sales; TSR / stock price,0000059478-26-000029,2026-03-20
+MRK,Health Care,Non-GAAP EPS,EPS,EPS; Other; Profit / income; Revenue / sales; TSR / stock price,0001193125-26-147704,2026-04-08
+AVGO,Information Technology,net revenue,Revenue / sales,Other; Profit / income; Revenue / sales; TSR / stock price,0001193125-26-085691,2026-03-02
+DAL,Industrials,Pre-Tax Income,Profit / income,Cash flow; Profit / income; Revenue / sales,0001308179-26-000345,2026-04-24
+PFE,Health Care,Adjusted Net Income,Profit / income,Cash flow; EPS; Profit / income; Revenue / sales,0000078003-26-000033,2026-03-12
+ABBV,Health Care,Adjusted diluted EPS,EPS,EPS; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001104659-26-033387,2026-03-23
+TJX,Consumer Discretionary,MIP Incentive Pre-Tax Income,Profit / income,EPS; Profit / income; Return on capital,0000109198-26-000015,2026-04-30
+UAL,Industrials,absolute Adjusted EPS,EPS,EPS; Other; Profit / income,0001104659-26-040467,2026-04-07
+COP,Energy,AdjustedROCE,Return on capital,Other; Return on capital,0001104659-26-036366,2026-03-30
+CSCO,Information Technology,operating income,Profit / income,Profit / income; Revenue / sales; TSR / stock price,0001308179-26-000439,2026-10-29
+HPQ,Information Technology,PARSU EPS,EPS,Cash flow; EPS; Profit / income; Revenue / sales,0000047217-26-000015,2026-02-25
+CHTR,Communication Services,Adjusted EBITDA,Profit / income,Cash flow; Other; Profit / income; Revenue / sales,0001140361-26-009220,2026-03-12
+TSN,Consumer Staples,"We determined Adjusted Operating Income to be the most important financial performance measure used to link Company performance to Compensation Actually Paid to our PEO and Non-PEO NEOs in fiscal year 2025. “Adjusted Operating Income” for purposes of annual incentive payments is a non-GAAP measure that means Operating Income but takes into account any unusual or unique items, such as one-time gains or losses, as determined by the Compensation and Leadership Development Committee.",Profit / income,Profit / income; Return on capital; TSR / stock price,0000100493-25-000114,2025-12-17
+GD,Industrials,annual ROIC,Return on capital,Cash flow; EPS; Profit / income; Return on capital; TSR / stock price,0001308179-26-000168,2026-03-27
+UBER,Industrials,Gross Bookings,Revenue / sales,Other; Profit / income; Revenue / sales; TSR / stock price,0001308179-26-000125,2026-03-23
+BMY,Health Care,total revenues,Revenue / sales,Other; Profit / income; Revenue / sales; TSR / stock price,0000014272-26-000006,2026-03-25
+KO,Consumer Staples,Organic revenue (non-GAAP) growth,Revenue / sales,Cash flow; EPS; Profit / income; Revenue / sales,0001104659-26-028215,2026-03-16
+NKE,Consumer Discretionary,Adjusted Revenue,Revenue / sales,Profit / income; Revenue / sales; TSR / stock price,0000320187-26-000089,2026-07-15
+GE,Industrials,Free cash flow,Cash flow,Cash flow; EPS; Profit / income; Revenue / sales,0000040545-26-000018,2026-03-12
+DE,Industrials,Operating Return on Operating Assets,Return on capital,Other; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001104659-26-003618,2026-01-14
+NFLX,Communication Services,F/X Neutral Operating Margin,Profit / income,Profit / income; Revenue / sales; TSR / stock price,0001193125-26-159286,2026-04-16
+TMO,Health Care,Adjusted EPS,EPS,Cash flow; EPS; Profit / income; Revenue / sales; TSR / stock price,0001193125-26-144585,2026-04-07
+ABT,Health Care,Adjusted Diluted EPS,EPS,Cash flow; EPS; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001308179-26-000064,2026-03-13
+QCOM,Information Technology,Adjusted EPS,EPS,EPS; Profit / income; Revenue / sales; TSR / stock price,0001104659-26-005781,2026-01-22
+DG,Consumer Staples,Adjusted EBIT,Profit / income,Profit / income; Return on capital; Revenue / sales,0001104659-26-040394,2026-04-07
+NOC,Industrials,Adjusted Cash Flow from Operations,Cash flow,Cash flow; Return on capital; TSR / stock price,0001133421-26-000007,2026-04-03
+BBY,Consumer Discretionary,Compensable Enterprise Operating Income,Profit / income,Profit / income; Revenue / sales; TSR / stock price,0001140361-26-018265,2026-04-30
+CRM,Information Technology,Relative TSR,TSR / stock price,Other; Profit / income; Revenue / sales; TSR / stock price,0001108524-26-000085,2026-04-16
+PM,Consumer Staples,"Adjusted Diluted EPS,1-year Growth (7)",EPS,Cash flow; EPS; Other; Revenue / sales; TSR / stock price,0001628280-26-021169,2026-03-26
+CBRE,Real Estate,Core EPS,EPS,EPS; Profit / income; TSR / stock price,0001193125-26-141285,2026-04-03
+DOW,Materials,Cumulative Cash from Operations,Cash flow,Cash flow; Other; Profit / income; Return on capital; TSR / stock price,0001193125-26-082583,2026-02-27
+MDLZ,Consumer Staples,adjusted gross profit growth,Profit / income,EPS; Other; Profit / income; Revenue / sales; TSR / stock price,0001628280-26-023640,2026-04-03
+GEV,Industrials,Adjusted EBITDA is,Profit / income,Cash flow; Profit / income; Revenue / sales,0001996810-26-000049,2026-04-03
+CRH,Materials,*.,Other,Cash flow; Profit / income; Return on capital,0001628280-26-021560,2026-03-27
+HON,Industrials,,Not disclosed,Cash flow; EPS; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0000773840-26-000029,2026-04-10
+MU,Information Technology,non-GAAP net income (loss),Profit / income,Other; Profit / income; TSR / stock price,0000723125-25-000038,2025-11-25
+SBUX,Consumer Discretionary,Adjusted EPS,EPS,EPS; Profit / income; Revenue / sales; TSR / stock price,0001213900-26-007780,2026-01-26
+AMGN,Health Care,"non-GAAP, earnings per share, or EPS",EPS,EPS; Other; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001193125-26-145588,2026-04-07
+MDT,Health Care,Revenue Growth,Revenue / sales,Cash flow; EPS; Revenue / sales; TSR / stock price,0001613103-26-000010,2026-08-17
+SLB,Energy,Adjusted EBITDA,Profit / income,Cash flow; Profit / income; Return on capital; TSR / stock price,0001308179-26-000024,2026-02-26
+AMD,Information Technology,Non-GAAP Net Income,Profit / income,Cash flow; EPS; Profit / income; Revenue / sales; TSR / stock price,0001193125-26-129057,2026-03-27
+HPE,Information Technology,,Not disclosed,Profit / income; Revenue / sales; TSR / stock price,0001645590-26-000019,2026-02-11
+DHI,Consumer Discretionary,pre-tax income,Profit / income,EPS; Profit / income; Return on capital; TSR / stock price,0000882184-25-000114,2025-12-10
+LEN,Consumer Discretionary,Pretax Income,Profit / income,Profit / income; Return on capital; TSR / stock price,0001193125-26-073504,2026-02-26
+LIN,Materials,Adjusted after-tax return on capital,Return on capital,Cash flow; Other; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001193125-26-192209,2026-04-29
+CMI,Industrials,EBITDA,Profit / income,Cash flow; Profit / income; Return on capital,0001104659-26-039158,2026-04-02
+OKE,Energy,diluted EPS,EPS,EPS; Return on capital; TSR / stock price,0001039684-26-000010,2026-04-01
+NUE,Materials,ROE,Return on capital,Return on capital; TSR / stock price,0001193125-26-127739,2026-03-27
+DUK,Utilities,Adjusted EPS,EPS,EPS; Other; TSR / stock price,0001104659-26-032443,2026-03-20
+SW,Materials,Adjusted EBITDA,Profit / income,Cash flow; EPS; Profit / income; Return on capital; TSR / stock price,0001104659-26-026094,2026-03-11
+FERG,Industrials,adjusted operating profit,Profit / income,EPS; Profit / income; Return on capital,0002011641-26-000016,2026-03-16
+NRG,Utilities,Adjusted EBITDA,Profit / income,Other; Profit / income; TSR / stock price,0001104659-26-030844,2026-03-18
+LYB,Materials,EBITDA,Profit / income,Cash flow; Other; Profit / income,0001308179-26-000250,2026-04-10
+JBL,Information Technology,CANCOI,Other,Cash flow; EPS; Other; Profit / income; TSR / stock price,0001193125-25-316927,2025-12-12
+SO,Utilities,relative TSR,TSR / stock price,EPS; Return on capital; TSR / stock price,0000092122-26-000028,2026-04-03
+GILD,Health Care,Net Product Sales,Revenue / sales,Profit / income; Revenue / sales; TSR / stock price,0001308179-26-000106,2026-03-20
+PWR,Industrials,AIP Adjusted EBITDA,Profit / income,EPS; Other; Profit / income; Return on capital,0001193125-26-150293,2026-04-10
+PCAR,Industrials,After-TaxReturn onRevenue,Profit / income,Profit / income; Return on capital; TSR / stock price,0001193125-26-113876,2026-03-18
+AMAT,Information Technology,Economic Profit,Profit / income,EPS; Profit / income; TSR / stock price,0001193125-26-027307,2026-01-28
+LUV,Industrials,ROIC (after-tax) less Excess Cash,Return on capital,Profit / income; Return on capital; TSR / stock price,0001193125-26-127237,2026-03-27
+BKR,Energy,Adjusted EBITDA,Profit / income,Cash flow; Profit / income; Return on capital; TSR / stock price,0001193125-26-130309,2026-03-30
+ETN,Industrials,Adjusted EPS,EPS,EPS; Other; TSR / stock price,0001193125-26-105117,2026-03-13
+BKNG,Consumer Discretionary,Revenue,Revenue / sales,Profit / income; Revenue / sales; TSR / stock price,0001308179-26-000310,2026-04-21
+MCD,Consumer Discretionary,annual EPS growth,EPS,EPS; Other; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001193125-26-145548,2026-04-07
+CCL,Consumer Discretionary,Adjusted Operating Income,Profit / income,Other; Profit / income; Return on capital; TSR / stock price,0001104659-26-021074,2026-02-27
+MAR,Consumer Discretionary,Adjusted EBITDA,Profit / income,Profit / income; TSR / stock price,0001140361-26-011590,2026-03-27
+FCX,Materials,Return on Investment,Return on capital,Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001193125-26-173666,2026-04-23
+NEE,Utilities,Adjusted EPS,EPS,EPS; Profit / income; Return on capital,0001104659-26-038551,2026-04-01
+CEG,Utilities,,Not disclosed,Cash flow; Other; Profit / income,0001552781-26-000140,2026-03-19
+WM,Industrials,Operating EBITDA,Profit / income,Cash flow; Profit / income; Revenue / sales; TSR / stock price,0001104659-26-037381,2026-03-31
+LYV,Communication Services,Adjusted Operating Income,Profit / income,Profit / income; TSR / stock price,0001193125-26-174146,2026-04-24
+SYK,Health Care,reported net sales growth,Revenue / sales,EPS; Profit / income; Revenue / sales,0000310764-26-000013,2026-03-23
+MMM,Industrials,Organic Sales Growth,Revenue / sales,Cash flow; EPS; Profit / income; Revenue / sales,0000066740-26-000151,2026-03-25
+KHC,Consumer Staples,Adjusted Operating Income,Profit / income,Cash flow; Other; Profit / income; Revenue / sales,0001193125-26-141397,2026-04-03
+PCG,Utilities,Non-GAAP core EPS,EPS,Cash flow; EPS; TSR / stock price,0001004980-26-000020,2026-04-09
+DHR,Health Care,Adjusted EPS,EPS,Cash flow; EPS; Revenue / sales; TSR / stock price,0000313616-26-000101,2026-03-25
+UNP,Industrials,Operating Income,Profit / income,Other; Profit / income; Return on capital,0000100885-26-000098,2026-03-25
+GPC,Consumer Discretionary,Adjusted EBITDA,Profit / income,EPS; Other; Revenue / sales; TSR / stock price,0000040987-26-000011,2026-02-27
+EXC,Utilities,Operating ROE*,Return on capital,,0001109357-26-000040,2026-03-18
+ADBE,Information Technology,Revenue,Revenue / sales,EPS; Revenue / sales; TSR / stock price,0000796343-26-000043,2026-02-27
+IP,Materials,Adjusted EBITDA,Profit / income,Profit / income; TSR / stock price,0001628280-26-021729,2026-03-27
+JCI,Industrials,EBIT Growth,Profit / income,Cash flow; Profit / income; Revenue / sales; TSR / stock price,0001104659-26-004565,2026-01-16
+SHW,Materials,Adjusted EPS,EPS,Cash flow; EPS; Other; Return on capital; Revenue / sales,0000089800-26-000025,2026-03-11
+MO,Consumer Staples,Adjusted diluted EPS,EPS,Cash flow; EPS; Other; TSR / stock price,0001104659-26-038900,2026-04-02
+LRCX,Information Technology,non-GAAP operating income as a percentage of revenue,Profit / income,Profit / income; TSR / stock price,0000707549-26-000047,2026-09-24
+APH,Information Technology,GAAP Diluted EPS,EPS,EPS; Other; Profit / income; Revenue / sales,0001104659-26-040688,2026-04-08
+ROST,Consumer Discretionary,Pre-tax earnings,Profit / income,Profit / income,0000745732-26-000013,2026-04-07
+NEM,Materials,Free Cash Flow,Cash flow,Cash flow; TSR / stock price,0001104659-26-035211,2026-03-26
+EOG,Energy,ROCE,Return on capital,Return on capital; TSR / stock price,0001104659-26-036125,2026-03-27
+CDW,Information Technology,adjusted EPS,EPS,Cash flow; EPS; Profit / income; TSR / stock price,0001308179-26-000251,2026-04-10
+HAL,Energy,Return on Capital Employed (ROCE),Return on capital,Other; Profit / income; Return on capital; TSR / stock price,0000045012-26-000033,2026-03-31
+SMCI,Information Technology,total revenue for the four fiscal quarters during each fiscal year,Revenue / sales,Other; Revenue / sales; TSR / stock price,0001375365-26-000008,2026-03-03
+AEP,Utilities,,Not disclosed,,0000004904-26-000022,2026-03-18
+BDX,Health Care,Revenue,Revenue / sales,Cash flow; EPS; Profit / income; Return on capital; Revenue / sales,0001628280-25-057846,2025-12-18
+CARR,Industrials,8Adjusted EPS,EPS,Cash flow; EPS; Profit / income; Revenue / sales; TSR / stock price,0001783180-26-000016,2026-03-03
+OXY,Energy,CROCE,Return on capital,Cash flow; Other; Return on capital; TSR / stock price,0001628280-26-019816,2026-03-19
+LHX,Industrials,Adjusted Free Cash Flow,Cash flow,Cash flow; EPS; Return on capital,0001104659-26-038170,2026-04-01
+TT,Industrials,Revenue($M) (e),Revenue / sales,Cash flow; Profit / income; Revenue / sales; TSR / stock price,0001628280-26-026679,2026-04-23
+CTSH,Information Technology,revenue,Revenue / sales,EPS; Profit / income; Revenue / sales; TSR / stock price,0001308179-26-000290,2026-04-17
+GEHC,Health Care,Organic revenue growth*,Revenue / sales,Cash flow; Profit / income; Revenue / sales,0001932393-26-000021,2026-03-19
+ADP,Industrials,adjusted net income growth,Profit / income,Profit / income; Revenue / sales,0001308179-26-000409,2026-09-24
+APTV,Consumer Discretionary,Adjusted Net Income,Profit / income,Profit / income; Return on capital; TSR / stock price,0001193125-26-108328,2026-03-16
+CL,Consumer Staples,Organic sales growth,Revenue / sales,Cash flow; EPS; Profit / income; Revenue / sales; TSR / stock price,0001308179-26-000136,2026-03-25
+CVNA,Consumer Discretionary,Adjusted EBITDA,Profit / income,Other; Profit / income,0001690820-26-000024,2026-03-25
+BSX,Health Care,Adjusted Net Sales,Revenue / sales,EPS; Other; Revenue / sales; TSR / stock price,0000885725-26-000025,2026-03-18
+PH,Industrials,EPS Growth Relative to Peer Group,EPS,Cash flow; EPS; Profit / income; Return on capital; Revenue / sales,0001308179-26-000394,2026-09-18
+DLTR,Consumer Staples,Adjusted Operating Income,Profit / income,EPS; Profit / income; Revenue / sales,0001104659-26-053500,2026-05-01
+EIX,Utilities,Core EPS,EPS,EPS; Profit / income; TSR / stock price,0001104659-26-027655,2026-03-13
+RSG,Industrials,adjusted free cash flow,Cash flow,Cash flow; EPS; Return on capital; TSR / stock price,0001193125-26-121796,2026-03-24
+AZO,Consumer Discretionary,Economic Profit,Profit / income,Profit / income; Return on capital; TSR / stock price,0001104659-26-119175,2026-10-27
+INTU,Information Technology,revenue,Revenue / sales,Profit / income; Revenue / sales; TSR / stock price,0000896878-25-000057,2025-11-26
+GIS,Consumer Staples,Organic Net Sales Growth,Revenue / sales,Cash flow; Profit / income; Revenue / sales; TSR / stock price,0001628280-26-056619,2026-08-13
+STLD,Materials,Pre-Tax Return on Equity,Return on capital,Return on capital; Revenue / sales,0001104659-26-035826,2026-03-27
+EMR,Industrials,Adjusted EPS,EPS,Cash flow; EPS,0000032604-25-000103,2025-12-12
+GWW,Industrials,Adjusted ROIC,Return on capital,Other; Profit / income; Return on capital; Revenue / sales,0001104659-26-025575,2026-03-10
+RCL,Consumer Discretionary,Adjusted Earnings (Loss) per Share,EPS,EPS; Profit / income; Return on capital,0000884887-26-000017,2026-04-17
+ORLY,Consumer Discretionary,Operating Income,Profit / income,Profit / income; Return on capital; Revenue / sales,0000898173-26-000014,2026-03-27
+VST,Utilities,,Not disclosed,EPS; Other; Profit / income,0001628280-26-019029,2026-03-18
+TXN,Information Technology,Operating profit,Profit / income,Profit / income; Revenue / sales; TSR / stock price,0000097476-26-000078,2026-03-04
+CASY,Consumer Staples,EBITDA,Profit / income,Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001140361-26-029280,2026-07-22
+MGM,Consumer Discretionary,RELATIVE TSR,TSR / stock price,TSR / stock price,0001193125-26-129074,2026-03-27
+UHS,Health Care,"Adjusted earnings per share, diluted",EPS,EPS; Profit / income; Return on capital,0001193125-26-148814,2026-04-09
+PHM,Consumer Discretionary,Adjusted pre-tax Income,Profit / income,Profit / income; Return on capital; TSR / stock price,0000822416-26-000016,2026-03-13
+OMC,Communication Services,TSR,TSR / stock price,EPS; Other; Profit / income; Return on capital,0001213900-26-034811,2026-03-26
+TEL,Information Technology,Adjusted Earnings Per Share,EPS,EPS; Profit / income; Revenue / sales,0001104659-26-003934,2026-01-15
+DVN,Energy,Cash Return on Capital Employed (CROCE),Return on capital,Cash flow; Other,0001104659-26-067065,2026-05-28
+LDOS,Industrials,Revenue,Revenue / sales,Cash flow; EPS; Profit / income; Revenue / sales; TSR / stock price,0001336920-26-000138,2026-03-19
+ED,Utilities,Adjusted EPS,EPS,EPS; Other; Profit / income; TSR / stock price,0001047862-26-000078,2026-04-08
+TRGP,Energy,AdjustedEBITDA,Profit / income,Cash flow; Profit / income; TSR / stock price,0001193125-26-126280,2026-03-26
+EME,Industrials,Adjusted earnings per share,EPS,Cash flow; EPS; Profit / income,0001140361-26-015809,2026-04-21
+KMI,Energy,DCF per share,EPS,EPS; Other,0001506307-26-000024,2026-04-02
+KDP,Consumer Staples,Adjusted operating income,Profit / income,Cash flow; EPS; Profit / income; Revenue / sales,0001193125-26-177266,2026-04-24
+D,Utilities,OperatingEarnings PerShare,EPS,EPS; TSR / stock price,0001193125-26-115180,2026-03-19
+KMB,Consumer Staples,annual organic sales growth,Revenue / sales,Cash flow; EPS; Other; Revenue / sales,0001628280-26-020404,2026-03-23
+IQV,Health Care,Adjusted Diluted EPS Growth,EPS,EPS; Profit / income; Revenue / sales; TSR / stock price,0001628280-26-012892,2026-02-27
+FOXA,Communication Services,Adjusted EBITDA,Profit / income,Cash flow; EPS; Other; Profit / income; TSR / stock price,0001628280-26-062480,2026-09-17
+CHRW,Industrials,"adjusted operating margin.(7)For 2023, our Former CEO was Scott Anderson.(8)For 2021 and 2022, our Former CEO was Robert C. Biesterfeld Jr",Profit / income,EPS; Profit / income,0001043277-26-000011,2026-03-24
+URI,Industrials,adjusted EBITDA,Profit / income,Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001193125-26-124113,2026-03-25
+ECL,Materials,ADJUSTED EPS,EPS,EPS; Profit / income; Return on capital; Revenue / sales; TSR / stock price,0001104659-26-032777,2026-03-20
+ITW,Industrials,After-tax ROIC,Return on capital,EPS; Other; Profit / income; Return on capital; Revenue / sales,0001193125-26-127599,2026-03-27
+PPG,Materials,adjusted earnings per diluted share,EPS,Cash flow; EPS; TSR / stock price,0000079879-26-000088,2026-03-05
+GLW,Information Technology,Core Net Sales,Revenue / sales,Cash flow; EPS; Other; Profit / income; Return on capital,0001206774-26-000148,2026-03-20
+TSCO,Consumer Discretionary,earnings per diluted share,EPS,EPS; Revenue / sales; TSR / stock price,0001193125-26-126620,2026-03-26
+SWK,Industrials,CFROI,Return on capital,Cash flow; EPS; Profit / income; Return on capital,0001140361-26-008170,2026-03-06
+FE,Utilities,Core Earnings,Profit / income,EPS; Profit / income; TSR / stock price,0001193125-26-138029,2026-04-01
+FANG,Energy,ROACE,Return on capital,Cash flow; Other; Return on capital; TSR / stock price,0001308179-26-000242,2026-04-09
