@@ -20,6 +20,7 @@ That needs Python and nothing else. Each query file says which figure you should
 | [Capex against cash flow](sql/02_capex_to_cash_flow.sql) | [Who's paying for the AI build-out?](https://gouravparida.online/research/ai-build-out/) |
 | [Sudden CEO exits](sql/03_sudden_ceo_exits.sql) | [What happens to a company when its CEO leaves overnight?](https://gouravparida.online/research/nvidia-ceo-succession/) |
 | [Players kept](sql/04_players_kept.sql) | [Does it matter if everyone stops playing your game?](https://gouravparida.online/research/game-player-counts/) |
+| [Launch peak against month 3](sql/05_launch_peak_vs_month_3.sql) | [Does a big launch mean a game will last?](https://gouravparida.online/research/game-launch-peaks/) |
 
 ## What's in here
 
@@ -35,7 +36,7 @@ Before publishing the CEO pay piece I compared 15 companies with their proxy sta
 
 ## Data
 
-`data/` holds small tables built from SEC filings, company releases and public market and player data. The share-price results are returns calculated from Nasdaq and Wall Street Journal daily prices. The player figures are percentages calculated from Steam Charts. These are snapshots as of each article's date. Nvidia reinstated Jensen Huang on 22 November 2026, after the CEO-exit piece was written.
+`data/` holds small tables built from SEC filings, company releases and public market and player data. The share-price results are returns calculated from Nasdaq and Wall Street Journal daily prices. The player figures are percentages and ratios calculated from Steam Charts and Steam review totals; launch peaks appear only as ranks. The Steam ID in each row lets you look a game up. These are snapshots as of each article's date. Nvidia reinstated Jensen Huang on 22 November 2026, after the CEO-exit piece was written.
 
 Nothing here is investment advice.
 
