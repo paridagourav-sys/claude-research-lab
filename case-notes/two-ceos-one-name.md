@@ -24,7 +24,7 @@ The tool kept one pay figure per year and read the name from a separate field. N
 
 ## What happened next
 
-I [reported it](https://github.com/dgunning/edgartools/issues/2272) with steps to reproduce. The maintainer fixed it on the main branch for the next release and checked it on 113 proxies, including Caterpillar, Home Depot and an earlier Procter & Gamble filing. Kroger, Johnson Controls, Netflix and Lennar were not part of that check.
+I [reported it](https://github.com/dgunning/edgartools/issues/2272) with steps to reproduce. The maintainer fixed it on the main branch for the next release and checked it on 113 proxies, including Caterpillar, Home Depot and an earlier Procter & Gamble filing. Kroger, Johnson Controls, Netflix and Lennar were not part of that check, so I ran those four on the unreleased fix (29 Dec 2026) and [posted the result](https://github.com/dgunning/edgartools/issues/2272). All 16 dollar figures matched the filings. One gap is left: for Kroger the tool now shows Sargent's pay with no name, because the filing's structured data doesn't tag it.
 
 ## Check your own data
 
