@@ -14,13 +14,14 @@ python3 sql/run.py
 
 That needs Python and nothing else. Each query file says which figure you should get.
 
-| Query | Article it comes from |
+| Query | Article or note it comes from |
 |---|---|
 | [CEO pay measures](sql/01_ceo_pay_measures.sql) | [What one disclosure measure can't tell you about CEO pay](https://gouravparida.online/research/ceo-pay-disclosures/) |
 | [Capex against cash flow](sql/02_capex_to_cash_flow.sql) | [Who's paying for the AI build-out?](https://gouravparida.online/research/ai-build-out/) |
 | [Sudden CEO exits](sql/03_sudden_ceo_exits.sql) | [What happens to a company when its CEO leaves overnight?](https://gouravparida.online/research/nvidia-ceo-succession/) |
 | [Players kept](sql/04_players_kept.sql) | [Does it matter if everyone stops playing your game?](https://gouravparida.online/research/game-player-counts/) |
 | [Launch peak against month 3](sql/05_launch_peak_vs_month_3.sql) | [Does a big launch mean a game will last?](https://gouravparida.online/research/game-launch-peaks/) |
+| [Two CEOs, one name](sql/06_two_ceos_one_name.sql) | [Checking a tool against the filing](case-notes/two-ceos-one-name.md) |
 
 ## What's in here
 
@@ -33,6 +34,8 @@ That needs Python and nothing else. Each query file says which figure you should
 ## What the checks have caught
 
 Before publishing the CEO pay piece I compared 15 companies with their proxy statements. Every extracted measure matched, one company's list was missing from the structured data, and 4 of about 70 measures were in the wrong category. I fixed the rules and reran all 197 companies.
+
+I also check the tools. Running [edgartools](https://github.com/dgunning/edgartools) on companies from the same study showed it could pair one CEO's name with another's pay. [The note](case-notes/two-ceos-one-name.md) has the seven filings and how to check.
 
 ## Data
 

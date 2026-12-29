@@ -8,3 +8,4 @@
 - [ ] Footnotes read for leases, guarantees and other commitments that sit outside the headline numbers.
 - [ ] Definitions compared with the prior year.
 - [ ] For a proxy: the company-selected measure is a disclosure choice. The pay weights are in the compensation discussion.
+- [ ] For a proxy with two or more CEOs in a year: match each name to its own pay figure in the filing text.
