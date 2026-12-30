@@ -31,6 +31,10 @@ That needs Python and nothing else. Each query file says which figure you should
 
 [`checklists/`](checklists/) covers reading a filing and checking a piece before it goes out.
 
+## What I use, and where
+
+[`CAPABILITIES.md`](CAPABILITIES.md) lists the tools behind my research and side projects: SQL, edgartools, pandas, scikit-learn, NumPy, Streamlit, Plotly, Pydantic, FastAPI, OR-Tools and PuLP. Each has the job it did and the code that did it.
+
 ## What the checks have caught
 
 Before publishing the CEO pay piece I compared 15 companies with their proxy statements. Every extracted measure matched, one company's list was missing from the structured data, and 4 of about 70 measures were in the wrong category. I fixed the rules and reran all 197 companies.
